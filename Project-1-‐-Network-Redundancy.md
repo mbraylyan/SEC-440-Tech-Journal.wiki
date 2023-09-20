@@ -63,7 +63,7 @@ set high-availability vrrp group langroup vrid '10'
 set high-availability vrrp group wangroup01 address 10.0.17.101/24
 set high-availability vrrp group wangroup01 interface 'eth0'
 set high-availability vrrp group wangroup01 priority '200'
-set high-availability vrrp group wangroup01 vrid '20'
+set high-availability vrrp group wangroup01 vrid '151'
 ```
 Make sure the priority for the primary server is higher, and that all other information matches between VRRP configurations. VRRP is tied to the interface, meaning that each interface needs its own configuration. There is a third interface on this system for the OPT network, but that was not required for this project's completion.
 
@@ -121,7 +121,7 @@ set high-availability vrrp group langroup vrid '10'
 set high-availability vrrp group wangroup01 address 10.0.17.101/24
 set high-availability vrrp group wangroup01 interface 'eth0'
 set high-availability vrrp group wangroup01 priority '100'
-set high-availability vrrp group wangroup01 vrid '20'
+set high-availability vrrp group wangroup01 vrid '151'
 ```
 You'll notice that the priority on this configuration is lower, vyos01 is the primary firewall and needs higher priority on VRRP.
 

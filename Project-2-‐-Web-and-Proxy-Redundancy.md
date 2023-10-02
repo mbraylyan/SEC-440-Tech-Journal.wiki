@@ -47,8 +47,32 @@ set high-availability vrrp group optgroup vrid '20'
 set service dns forwarding listen-address '10.0.6.1'
 set service dns forwarding listen-address '10.0.6.3'
 ```
+### web02
 
+* basic config (users, hostname)
+* nmtui for IPs and DNS
+* httpd for the website
+* make sure the web02 website is distinct from the web01 website
+
+### HAProxy
+
+**ha1 Netplan**
+
+![image](https://github.com/mbraylyan/SEC-440-Tech-Journal/assets/71139353/65fdf386-9f3e-494f-9d69-d1e02ff6e6aa)
+
+**ha2 Netplan**
+
+![image](https://github.com/mbraylyan/SEC-440-Tech-Journal/assets/71139353/2d94e717-4999-4a68-9023-00e7e98f2d6c)
+
+This [guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-highly-available-haproxy-servers-with-keepalived-and-reserved-ips-on-ubuntu-14-04) is a good resource for configuring HAProxy. Both of my configuration files are located in the [code section](https://github.com/mbraylyan/SEC-440-Tech-Journal/blob/main/Vyos%20Configs/week5_1haproxy.cfg) of this repository.
+
+
+### keepalived
+
+This [guide](https://www.questioncomputer.com/how-to-install-and-lab-keepalived-on-ubuntu-20-04-and-rocky-linux-8-5/) is good for keepalived configs, the exact configs I used are available in the [code section](https://github.com/mbraylyan/SEC-440-Tech-Journal/blob/main/Vyos%20Configs/1keepalived.conf) of this repo. 
+<br>
+keepalived is basically just VRRP, so the configs are extremely similar, and make it easy to understand.
 
 
 ### Reflections
-
+This lab wasn't too bad, there were a lot of good resources online, and most of the concepts were straightforwards.

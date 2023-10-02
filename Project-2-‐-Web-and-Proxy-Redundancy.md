@@ -71,7 +71,8 @@ This [guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-high
 
 ### keepalived
 
-This [guide](https://www.questioncomputer.com/how-to-install-and-lab-keepalived-on-ubuntu-20-04-and-rocky-linux-8-5/) is good for keepalived configs, the exact configs I used are available in the [code section](https://github.com/mbraylyan/SEC-440-Tech-Journal/blob/main/Vyos%20Configs/1keepalived.conf) of this repo. 
+This [guide](https://www.questioncomputer.com/how-to-install-and-lab-keepalived-on-ubuntu-20-04-and-rocky-linux-8-5/) is good for keepalived configs, the exact configs I used are available in the [code section](https://github.com/mbraylyan/SEC-440-Tech-Journal/blob/main/Vyos%20Configs/1keepalived.conf) of this repository. 
+<br>
 <br>
 keepalived is basically just VRRP, so the configs are extremely similar, and make it easy to understand.
 

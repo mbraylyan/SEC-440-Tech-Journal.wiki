@@ -14,6 +14,8 @@ This project involves configuring the OPT segment of our network, web02, and 2 H
 
 ### vyos01
 
+* These are the final configs at the end of the lab. The NAT rules needed to be properly updated to point to the VRRP address of the HAProxy servers at the end.
+
 ```
 set interfaces ethernet eth2 address '10.0.6.2/24'
 set interfaces ethernet eth2 description 'SEC440-OPT'

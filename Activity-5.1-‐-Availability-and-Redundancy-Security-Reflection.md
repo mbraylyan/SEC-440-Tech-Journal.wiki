@@ -9,4 +9,4 @@ Problem 2: SSH Credentials
 <br>
 
 Problem 3: SQL Vulnerabilities
-* Currently, the MariaDB database has no protection, and is accessible by any machine on the network through the php page hosted on web01. While there is no sensitive information currently stored in the database, it is still potentially vulnerable to attacks.
+* Currently, the MariaDB database has no protection, and is accessible by any machine on the network through the php page hosted on web01. While there is no sensitive information currently stored in the database, it is still potentially vulnerable to attacks. This could be solved by implemented SQL injection protections on the database and web server.
